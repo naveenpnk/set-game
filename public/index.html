@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#214e3b">
+  <title>Fruit Loop — A little friendly competition</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="site-header"><a class="brand" href="/"><span class="brand-icon">✳</span> fruit loop<span class="brand-dot">.</span></a><span class="header-note">LESS MEETINGS. MORE MATCHING.</span><span class="pill">● A team-play kind of break</span></header>
+  <main class="landing">
+    <section class="hero">
+      <div class="eyebrow"><span class="tiny-line"></span> THE FRESHEST WAY TO TAKE FIVE</div>
+      <h1>Good teams.<br>Great <span class="serif-word">chemistry.</span><br>A little <span class="orange-word">fruit.</span></h1>
+      <p class="hero-description">Trade cards. Make your matching set.<br>Turn a regular team break into a little friendly competition.</p>
+      <div class="hero-cards" aria-label="Match three apples to win">
+        <div class="demo-card demo-one"><span>A</span><strong>🍎</strong><small>APPLE</small></div>
+        <div class="demo-card demo-two"><span>A</span><strong>🍎</strong><small>APPLE</small></div>
+        <div class="demo-card demo-three"><span>A</span><strong>🍎</strong><small>APPLE</small></div>
+        <span class="match-sticker">three's a party!</span>
+        <span class="spark spark-one">✦</span><span class="spark spark-two">✧</span>
+      </div>
+      <div class="hero-meta"><span>👥 5–10 players</span><span>↻ Take turns</span><span>✧ No sign-ups. Just good vibes.</span></div>
+    </section>
+    <section class="entry-column">
+      <div class="entry-card">
+        <div class="eyebrow">YOUR NEXT TEAM BREAK STARTS HERE</div>
+        <h2>Get in the loop<span class="orange-word">.</span></h2>
+        <p>One room. Your people. A handful of fruit.</p>
+        <form action="/player.html" method="get" class="join-form">
+          <label for="name">Your name <span>Make it a good one.</span></label>
+          <input id="name" name="name" placeholder="e.g. Alex" maxlength="24" autocomplete="given-name" required>
+          <label for="code">Room code <span>Ask your host.</span></label>
+          <input id="code" class="code-input" name="code" placeholder="ABC123" minlength="6" maxlength="6" pattern="[A-Za-z2-9]{6}" autocomplete="off" required>
+          <button class="button primary wide" type="submit">Join the fun <span>↗</span></button>
+        </form>
+        <div class="divider"><span>OR BRING EVERYONE TOGETHER</span></div>
+        <a class="button secondary wide" href="/host.html">Create Game <span>＋</span></a>
+        <p class="small-note">You're the host. We'll handle the shuffle.</p>
+      </div>
+      <div class="tip"><span>💡</span><p><strong>A Teams call's perfect company.</strong><br>Share the code, keep the banter, and let the cards do their thing.</p></div>
+    </section>
+    <section class="how-to">
+      <div class="how-heading"><div class="eyebrow">SMALL RULEBOOK. BIG ENERGY.</div><h2>Easy as one, two, three.</h2></div>
+      <div class="step"><span class="step-number">01</span><div><h3>Grab a seat</h3><p>Join your host's room.<br>Start with 3 or 4 cards.</p></div></div>
+      <div class="step"><span class="step-number">02</span><div><h3>Pass it on</h3><p>On your turn, send one card<br>clockwise to your teammate.</p></div></div>
+      <div class="step"><span class="step-number">03</span><div><h3>Make your match</h3><p>Match 3 or 4: your host decides.<br>Win the round. Claim the glory.</p></div></div>
+    </section>
+  </main>
+  <footer><span>A little play goes a long way.</span><span>Made for teams, not leaderboards. ✳</span></footer>
+</body>
+</html>

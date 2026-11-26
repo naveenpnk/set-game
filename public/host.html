@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Host a game — Fruit Loop</title><link rel="stylesheet" href="/style.css">
+  <script src="/socket.io/socket.io.js" defer></script><script src="/common.js" defer></script><script src="/host.js" defer></script>
+</head>
+<body>
+  <header class="site-header"><a class="brand" href="/"><span class="brand-icon">✳</span> fruit loop<span class="brand-dot">.</span></a><span class="pill">✧ You're the host</span></header>
+  <main class="game-layout">
+    <section class="page-heading"><div class="eyebrow">GOOD COMPANY. A LITTLE COMPETITION.</div><h1>Your table is ready<span class="orange-word">.</span></h1><p>Gather your people. We'll bring the fruit.</p></section>
+    <p id="notice" class="notice" role="status" hidden></p>
+    <div class="dashboard-grid">
+      <aside class="panel room-panel"><div class="eyebrow">THE SECRET HANDSHAKE</div><h2>Share your room</h2><p>Send this code to your team on Teams.</p><div id="room-code" class="room-code">------</div><button id="copy-code" class="button secondary wide" disabled>Copy room code ⧉</button><div class="mini-rule">👥 The host is the referee, not a player.<br>Invite 5–10 teammates to take a seat.</div></aside>
+      <section class="panel"><div class="section-top"><h2>At the table</h2><span id="player-count" class="pill">0 / 10 players</span></div><ol id="players" class="player-list"></ol><p id="empty-players" class="empty-state">The best breaks are shared.<br>Your teammates will appear here as they join.</p><p class="muted small">Seats follow join order. Cards travel clockwise.</p></section>
+    </div>
+    <section class="panel rules-panel" aria-labelledby="rules-heading">
+      <div><h2 id="rules-heading">Make it your round</h2><p id="rules-summary" class="muted small">3 cards each · Match 3 to win</p></div>
+      <div class="rule-fields">
+        <label for="hand-size">Cards per player<select id="hand-size" disabled><option value="3">3 cards</option><option value="4">4 cards</option></select></label>
+        <label for="match-count">Matching cards to win<select id="match-count" disabled><option value="3">3 matching</option><option value="4" disabled>4 matching</option></select></label>
+      </div>
+      <p class="muted small">Choose before starting. Reset to the lobby to change rules for the next round.</p>
+    </section>
+    <section class="panel controls-panel"><div><span id="status" class="status-badge">Connecting</span><h2 id="turn-label">Setting up your room...</h2><p id="host-help">Just a moment.</p></div><div class="control-buttons"><button id="start-game" class="button primary" disabled>Start Game ↗</button><button id="restart-game" class="button secondary" disabled>Reset / Restart</button><button id="end-game" class="button danger" disabled>End Game</button></div></section>
+    <dialog id="winner" class="winner-panel" aria-labelledby="winner-title" aria-describedby="winner-description"></dialog>
+  </main>
+  <footer><span>Your only agenda: have a good time.</span><a href="/">Back to home ↗</a></footer>
+</body>
+</html>

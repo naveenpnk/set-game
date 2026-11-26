@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Your hand — Fruit Loop</title><link rel="stylesheet" href="/style.css">
+  <script src="/socket.io/socket.io.js" defer></script><script src="/common.js" defer></script><script src="/player.js" defer></script>
+</head>
+<body>
+  <header class="site-header"><a class="brand" href="/"><span class="brand-icon">✳</span> fruit loop<span class="brand-dot">.</span></a><span class="pill">Room <strong id="room-code">------</strong></span></header>
+  <main class="game-layout player-layout">
+    <section class="page-heading"><div class="eyebrow">A FRESH HAND. A FRESH CHANCE.</div><h1>Hey, <span id="player-name">teammate</span><span class="orange-word">.</span></h1><p id="round-rules">Your host chooses the round rules before starting.</p></section>
+    <p id="notice" class="notice" role="status" hidden></p>
+    <section class="panel table-panel"><div class="section-top"><h2>Your circle</h2><span id="status" class="status-badge">Connecting</span></div><ol id="players" class="player-list compact"></ol></section>
+    <section class="hand-panel">
+      <div id="turn-banner" class="turn-banner" aria-live="polite">Joining your table...</div>
+      <div id="neighbors" class="neighbors" hidden><span>← From <strong id="previous-player"></strong></span><span>To <strong id="next-player"></strong> →</span></div>
+      <div id="hand" class="hand" aria-label="Your cards"></div>
+      <p id="hand-help" class="muted">Get comfortable. The fun's about to start.</p>
+      <button id="pass-card" class="button primary pass-button" disabled>Pass Card →</button>
+      <p id="match-instructions" class="small muted">Keep your favorites. Pass any one card.</p>
+    </section>
+    <dialog id="winner" class="winner-panel" aria-labelledby="winner-title" aria-describedby="winner-description"></dialog>
+  </main>
+  <footer><span>Your hand is just between us.</span><a href="/">Leave table ↗</a></footer>
+</body>
+</html>
